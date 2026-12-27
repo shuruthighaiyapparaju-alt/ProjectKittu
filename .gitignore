@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+kittu_save.json
+main_*.py
